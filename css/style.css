@@ -495,6 +495,20 @@ nav a:hover {
     content: " →";
 }
 
+/* Footer */
+
+footer {
+    padding: 25px 5%;
+    border-top: 1px solid var(--color-border);
+    text-align: center;
+    font-size: 13px;
+    color: var(--color-muted);
+}
+
+footer p {
+    margin: 5px 0;
+}
+
 /* Responsive design - Desktop */
 
 @media (min-width: 992px) {
@@ -576,6 +590,12 @@ nav a:hover {
 
     .contact-subtitle {
         font-size: 28px;
+    }
+
+    footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
     }
 }
 

@@ -8,13 +8,14 @@
     --color-border: #D8D2C5;
     --color-surface: #FFFCF6;
 }
+
 * {
     box-sizing: border-box;
 }
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 100px;
+    scroll-padding-top: 130px;
 }
 
 body {
@@ -40,8 +41,10 @@ a {
 
 header {
     display: flex;
+    flex-direction: column;
     justify-content: space-between;
     align-items: center;
+    gap: 15px;
     padding: 20px 5%;
     border-bottom: 1px solid var(--color-border);
     position: sticky;
@@ -59,7 +62,9 @@ header {
 
 nav {
     display: flex;
-    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
 nav a {
@@ -75,19 +80,19 @@ nav a:hover {
 
 .hero {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr);
     align-items: center;
-    gap: 50px;
-    padding: 60px 5%;
+    gap: 30px;
+    padding: 40px 5%;
 }
 
 .hero-images {
     display: grid;
     grid-template-columns: 1.4fr 1fr;
     grid-template-rows: 1fr 1fr;
-    gap: 12px;
+    gap: 8px;
     margin: 0;
-    height: 500px;
+    height: 350px;
 }
 
 .hero-images img {
@@ -115,7 +120,7 @@ nav a:hover {
 }
 
 .hero-content h1 {
-    font-size: 64px;
+    font-size: 36px;
     font-weight: 800;
     line-height: 1.05;
     text-transform: uppercase;
@@ -131,7 +136,7 @@ nav a:hover {
 
 .hero-subtitle {
     font-family: Georgia, serif;
-    font-size: 36px;
+    font-size: 28px;
     font-style: italic;
     color: var(--color-accent);
     margin: 10px 0 20px;
@@ -154,6 +159,7 @@ nav a:hover {
 }
 
 /* Hero buttons */
+
 .btn-primary,
 .btn-secondary {
     display: inline-flex;
@@ -165,6 +171,7 @@ nav a:hover {
     border-radius: 4px;
     border: 1px solid var(--color-text);
     transition: 0.3s ease;
+    margin-bottom: 10px;
 }
 
 .btn-primary {
@@ -190,4 +197,45 @@ nav a:hover {
 .btn-secondary:hover {
     background-color: var(--color-text);
     color: var(--color-background);
+}
+
+/* Responsive design - Desktop */
+
+@media (min-width: 992px) {
+
+    html {
+        scroll-padding-top: 100px;
+    }
+
+    header {
+        flex-direction: row;
+    }
+
+    nav {
+        gap: 30px;
+    }
+
+    .hero {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 50px;
+        padding: 60px 5%;
+    }
+
+    .hero-images {
+        height: 500px;
+        gap: 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 64px;
+    }
+
+    .hero-subtitle {
+        font-size: 36px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        margin-bottom: 0;
+    }
 }

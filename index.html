@@ -1,14 +1,311 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
     <title>Lily Boyce | Portfolio</title>
 </head>
+
 <body>
 
-    
-<script src="js/main.js"></script>    
+    <!-- Header and navigation -->
+    <header>
+        <a href="#home" class="logo">Lily Boyce</a>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <section class="hero-content">
+                <p class="hero-label">PORTFOLIO</p>
+                <h1>Software Developer</h1>
+                <p class="hero-subtitle">In the making.</p>
+                <p>Student in software development with a passion for creating useful, user-friendly and visually
+                    appealing solutions.</p>
+
+                <ul class="hero-skills">
+                    <li>C#</li>
+                    <li>.NET</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+
+                <a href="#projects" class="btn-primary">Explore my work</a>
+
+                <a href="documents/Lily-Boyce-CV.pdf" class="btn-secondary" download>
+                    Download my CV
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3v12" />
+                        <path d="m7 10 5 5 5-5" />
+                        <path d="M5 16v5h14v-5" />
+                    </svg>
+                </a>
+
+            </section>
+            <figure class="hero-images">
+                <img src="images/greenery.jpeg" alt="Green garden pathway">
+                <img src="images/horse.jpg" alt="Woman riding horse">
+                <img src="images/portrait.jpg" alt="Portrait of girl">
+            </figure>
+        </section>
+
+        <!-- Selected projects -->
+        <section id="projects" class="projects">
+            <h2>Selected Projects</h2>
+
+            <article class="projects-card">
+                <img src="images/supportdesk.png" alt="Laptop with code and desk accessories">
+                <h3>SupportDesk</h3>
+                <p>A support ticket management system built with C# and .NET, focusing on customer management, ticket
+                    handling and object-oriented programming.</p>
+                <ul class="project-skills">
+                    <li>C#</li>
+                    <li>.NET</li>
+                </ul>
+                <a href="https://github.com/XxNitXZ/SupportDesk" target="_blank" rel="noopener noreferrer">View
+                    project</a>
+            </article>
+
+            <article class="projects-card">
+                <img src="images/harrys-bilar.png" alt="Hands typing on a laptop keyboard">
+                <h3>Hederlige Harrys Bilar</h3>
+                <p>A car dealership website developed as a collaborative group project, focusing on responsive web
+                    design, user-friendly navigation and agile development.</p>
+                <ul class="project-skills">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Bootstrap</li>
+                    <li>Git</li>
+                    <li>Scrum</li>
+                </ul>
+                <a href="https://github.com/LundholmKod/Hederlige-Harrys-Fina-Bilar" target="_blank"
+                    rel="noopener noreferrer">View project</a>
+            </article>
+
+            <article class="projects-card">
+                <img src="images/booking-system.png" alt="Laptop with a UML diagram and project planning notes">
+                <h3>Booking System</h3>
+                <p>A booking system developed using C# and .NET, with a focus on object-oriented design, UML modelling
+                    and requirements analysis.</p>
+                <ul class="project-skills">
+                    <li>C#</li>
+                    <li>.NET</li>
+                    <li>UML</li>
+                    <li>Object-Oriented Design</li>
+                </ul>
+                <a href="https://github.com/lilyboyce96/BookingSystem" target="_blank" rel="noopener noreferrer">View
+                    project</a>
+            </article>
+        </section>
+
+        <!-- About me -->
+        <section id="about" class="about">
+
+            <section class="about-content">
+                <h2>About me</h2>
+
+                <p>
+                    I am an aspiring software developer who enjoys learning,
+                    being creative and taking on new challenges. What draws
+                    me to software development is the opportunity to combine
+                    structure and creativity, turning ideas into meaningful
+                    solutions.
+                </p>
+
+                <p>
+                    Throughout my studies, I have developed an interest in
+                    both the technical and visual aspects of development.
+                    I enjoy understanding how things work, paying attention
+                    to the details and continuously improving my skills.
+                    I look forward to growing as a developer and contributing
+                    to projects where I can make a difference.
+                </p>
+
+                <p>
+                    When I am not coding, you will often find me travelling,
+                    capturing moments through photography, spending time
+                    with horses or enjoying the outdoors with my dog, Romeo.
+                    I appreciate new experiences, different perspectives
+                    and opportunities to learn, both personally and professionally.
+                </p>
+            </section>
+
+            <figure class="about-image">
+                <img src="images/romeo.jpeg" alt="Romeo surrounded by leaves">
+            </figure>
+
+        </section>
+
+        <!-- Skills and knowledge -->
+        <section id="skills" class="skills">
+            <h2>Skills & Knowledge</h2>
+
+            <section class="skills-category">
+                <svg class="skills-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path d="m8 6-6 6 6 6" />
+                    <path d="m16 6 6 6-6 6" />
+                    <path d="m14 4-4 16" />
+                </svg>
+                <h3>Programming & Web</h3>
+                <ul>
+                    <li>C#</li>
+                    <li>.NET</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Bootstrap</li>
+                </ul>
+            </section>
+
+            <section class="skills-category">
+                <svg class="skills-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+                    <rect x="9" y="2" width="6" height="6" rx="1" />
+                    <rect x="2" y="16" width="6" height="6" rx="1" />
+                    <rect x="16" y="16" width="6" height="6" rx="1" />
+                    <path d="M12 8v4M5 16v-4h14v4" />
+                </svg>
+                <h3>Software Development</h3>
+                <ul>
+                    <li>Object-oriented programming</li>
+                    <li>UML modelling</li>
+                    <li>Requirements analysis</li>
+                    <li>Unit testing</li>
+                    <li>Agile development</li>
+                    <li>Scrum</li>
+                </ul>
+            </section>
+
+            <section class="skills-category">
+                <svg class="skills-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="14" rx="2" />
+                    <path d="M8 21h8M12 17v4" />
+                </svg>
+                <h3>Tools & Technologies</h3>
+                <ul>
+                    <li>Git</li>
+                    <li>GitHub</li>
+                    <li>Visual Studio</li>
+                    <li>Visual Studio Code</li>
+                </ul>
+            </section>
+        </section>
+
+        <!-- References -->
+        <section id="references" class="references">
+            <h2>References</h2>
+            <p>References available upon request.</p>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="contact">
+
+            <!-- Contact information -->
+            <section class="contact-info">
+                <h2>Let's connect.</h2>
+
+                <p class="contact-subtitle">I'd love to hear from you.</p>
+
+                <p>Feel free to reach out if you have any questions, opportunities or just want to say hello.</p>
+
+                <!-- Contact links -->
+                <ul class="contact-links">
+                    <li>
+                        <a href="https://www.linkedin.com/in/lily-boyce-a513051b3/" target="_blank"
+                            rel="noopener noreferrer">
+
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7
+                            a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" />
+                                <rect x="2" y="9" width="4" height="12" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+
+                            LinkedIn
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://github.com/lilyboyce96" target="_blank" rel="noopener noreferrer">
+
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M9 19c-4.3 1.4-4.3-2.5-6-3
+                            m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6
+                            c3-.3 6.1-1.5 6.1-6.7a5.2 5.2 0 0 0-1.4-3.6
+                            4.8 4.8 0 0 0-.1-3.6s-1.1-.3-3.7 1.4
+                            a13 13 0 0 0-6.8 0C5.6 1.3 4.5 1.6 4.5 1.6
+                            a4.8 4.8 0 0 0-.1 3.6A5.2 5.2 0 0 0 3 8.8
+                            c0 5.2 3.1 6.4 6.1 6.7A3.4 3.4 0 0 0 8 18.1V22" />
+                            </svg>
+
+                            GitHub
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="mailto:lily.esther.boyce@gmail.com">
+
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="4" width="20" height="16" rx="2" />
+                                <path d="m2 6 10 7L22 6" />
+                            </svg>
+
+                            Email
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Contact form -->
+            <form id="contact-form" class="contact-form">
+
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Your email address" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Subject" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Your message" rows="5" required></textarea>
+
+                <button type="submit">Send message</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Lily Boyce. All rights reserved.</p>
+        <p>Designed & developed by Lily Boyce.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+
 </body>
+
 </html>

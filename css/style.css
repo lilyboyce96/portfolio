@@ -495,6 +495,22 @@ nav a:hover {
     content: " →";
 }
 
+/* Contact form validation */
+.form-error {
+    color: #A13D32;
+    font-size: 13px;
+    margin: 0;
+}
+
+.form-error:empty {
+    display: none;
+}
+
+.contact-form input.invalid,
+.contact-form textarea.invalid {
+    border-color: #A13D32;
+}
+
 /* Footer */
 
 footer {

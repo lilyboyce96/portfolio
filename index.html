@@ -276,19 +276,23 @@
             </section>
 
             <!-- Contact form -->
-            <form id="contact-form" class="contact-form">
+            <form id="contact-form" class="contact-form" novalidate>
 
                 <label for="name">Name</label>
                 <input type="text" id="name" name="name" placeholder="Your name" required>
+                <p id="name-error" class="form-error" aria-live="polite"></p>
 
                 <label for="email">Email</label>
                 <input type="email" id="email" name="email" placeholder="Your email address" required>
+                <p id="email-error" class="form-error" aria-live="polite"></p>
 
                 <label for="subject">Subject</label>
                 <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                <p id="subject-error" class="form-error" aria-live="polite"></p>
 
                 <label for="message">Message</label>
                 <textarea id="message" name="message" placeholder="Your message" rows="5" required></textarea>
+                <p id="message-error" class="form-error" aria-live="polite"></p>
 
                 <button type="submit">Send message</button>
 
@@ -305,6 +309,8 @@
 
     <!-- JavaScript -->
     <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/weather.js"></script>
 
 </body>
 

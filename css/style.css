@@ -365,6 +365,136 @@ nav a:hover {
     margin-bottom: 15px;
 }
 
+/* References */
+
+.references {
+    padding: 40px 5%;
+    text-align: center;
+    border-top: 1px solid var(--color-border);
+}
+
+.references h2 {
+    font-size: 24px;
+    margin: 0 0 10px;
+}
+
+.references p {
+    color: var(--color-muted);
+    font-family: Georgia, serif;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Contact */
+
+.contact {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 40px 5%;
+    border-top: 1px solid var(--color-border);
+}
+
+.contact-info h2 {
+    font-size: 32px;
+    margin: 0 0 10px;
+}
+
+.contact-subtitle {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-style: italic;
+    color: var(--color-accent);
+}
+
+.contact-info p {
+    line-height: 1.8;
+}
+
+/* Contact links */
+
+.contact-links {
+    list-style: none;
+    padding: 20px 0 0;
+    margin-top: 25px;
+    border-top: 1px solid var(--color-border);
+}
+
+.contact-links li {
+    margin-bottom: 15px;
+}
+
+.contact-links a:hover {
+    color: var(--color-accent);
+}
+
+.contact-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.contact-icon {
+    width: 22px;
+    height: 22px;
+    color: var(--color-accent);
+}
+
+/* Contact form */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form label {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    font-family: inherit;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+}
+
+.contact-form button {
+    background-color: var(--color-text);
+    color: var(--color-background);
+    border: none;
+    border-radius: 4px;
+    padding: 14px 24px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: var(--color-accent);
+}
+
+.contact-form button::after {
+    content: " →";
+}
+
 /* Responsive design - Desktop */
 
 @media (min-width: 992px) {
@@ -438,5 +568,23 @@ nav a:hover {
 
     .skills h2 {
         font-size: 32px;
+    }
+
+    .contact-info h2 {
+        font-size: 40px;
+    }
+
+    .contact-subtitle {
+        font-size: 28px;
+    }
+}
+
+/* Contact - tablet and desktop */
+
+@media (min-width: 768px) {
+    .contact {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        padding: 60px 5%;
     }
 }

@@ -511,6 +511,29 @@ nav a:hover {
     border-color: #A13D32;
 }
 
+/* Weather information */
+.weather {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 5%;
+    color: var(--color-muted);
+    font-size: 14px;
+}
+
+.weather-icon {
+    width: 22px;
+    height: 22px;
+    color: var(--color-accent);
+    flex-shrink: 0;
+}
+
+.weather p {
+    margin: 0;
+    text-align: center;
+}
+
 /* Footer */
 
 footer {
